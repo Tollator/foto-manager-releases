@@ -1,0 +1,28 @@
+FotoManager – End-User License Agreement (Freeware)
+Copyright (c) 2025-2026 Tollator. All rights reserved.
+
+1. License Grant
+Tollator grants you a free, non-exclusive, non-transferable, revocable license
+to download, install, and use the compiled FotoManager desktop application on
+Windows 11 devices for personal and non-commercial use.
+
+2. Restrictions
+You may not reverse-engineer, decompile, disassemble, redistribute, resell, or
+create derivative works of the proprietary source code except where expressly
+permitted by applicable law.
+
+3. Third-Party Components & Optional AI Models
+FotoManager uses open-source libraries (including .NET 8, Windows App SDK,
+Win2D, SQLite, MetadataExtractor, LibRaw, ONNX Runtime, Leaflet) and optional
+offline AI models which remain subject to their respective third-party licenses.
+
+4. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+PUBLISHER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM
+THE USE OF THE SOFTWARE. ALWAYS MAINTAIN REGULAR BACKUPS OF YOUR MEDIA FILES.
+
+5. Support & Privacy
+Support & Issue Tracker: https://github.com/Tollator/foto-manager-releases/issues
+Privacy Policy: https://github.com/Tollator/foto-manager-releases/blob/main/PRIVACY.md
