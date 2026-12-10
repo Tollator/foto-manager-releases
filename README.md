@@ -2,9 +2,9 @@
 
 Offizielles Download- und Update-Repository für **FotoManager** – den nativen Windows-11-Foto-, Video- & Dokumentenmanager im Lightroom-CC-Stil für lokale Ordner und SMB-NAS-Bibliotheken.
 
-## Aktuelle Version: `v3.7.1`
+## Aktuelle Version: `v3.7.2`
 
-- **Windows-Installer (64-Bit):** [`FotoManager-Setup-3.7.1-win-x64.exe`](https://github.com/Tollator/foto-manager-releases/releases/download/v3.7.1/FotoManager-Setup-3.7.1-win-x64.exe)
+- **Windows-Installer (64-Bit):** [`FotoManager-Setup-3.7.2-win-x64.exe`](https://github.com/Tollator/foto-manager-releases/releases/download/v3.7.2/FotoManager-Setup-3.7.2-win-x64.exe)
 - **Alle Releases & Änderungsprotokoll:** [GitHub Releases](https://github.com/Tollator/foto-manager-releases/releases)
 - **Datenschutzerklärung / Privacy Policy:** [`PRIVACY.md`](https://github.com/Tollator/foto-manager-releases/blob/main/PRIVACY.md)
 - **Lizenz:** [`LICENSE`](https://github.com/Tollator/foto-manager-releases/blob/main/LICENSE)
